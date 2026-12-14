@@ -1,0 +1,135 @@
+Stage B: residual of the linear law r = Q_z + k RT/m - Emax (kJ/mol), MC vs mean field on the same lattices
+  L = 128, 2 realizations, 60000 sweeps per point; Emax = 50, W = 22 kJ/mol, T = 300 K, eps_S = 0
+  r0: no interaction (exact, same lattice); MF-rand: Bragg-Williams (eq global); MF-loc: Fowler-Guggenheim per site (eq local)
+
+H1  dilute anchor (theta <= 0.012): max |r - r0| and max |r - r0|/se
+    k=1 w/RT=+1.0     16: max|r-r0| = 0.127, max z = 9.1
+    k=1 w/RT=+1.0      4: max|r-r0| = 0.089, max z = 7.5
+    k=1 w/RT=+1.0 random: max|r-r0| = 0.017, max z = 1.0
+    k=1 w/RT=+2.0     16: max|r-r0| = 0.294, max z = 23.6
+    k=1 w/RT=+2.0      4: max|r-r0| = 0.279, max z = 23.1
+    k=1 w/RT=+2.0 random: max|r-r0| = 0.026, max z = 2.1
+    k=2 w/RT=-1.0     16: max|r-r0| = 0.174, max z = 6.6
+    k=2 w/RT=-1.0      4: max|r-r0| = 0.144, max z = 5.5
+    k=2 w/RT=-1.0 random: max|r-r0| = 0.050, max z = 2.0
+    k=2 w/RT=+0.5     16: max|r-r0| = 0.107, max z = 4.9
+    k=2 w/RT=+0.5      4: max|r-r0| = 0.102, max z = 3.4
+    k=2 w/RT=+0.5 random: max|r-r0| = 0.073, max z = 3.3
+    k=2 w/RT=+1.0      1: max|r-r0| = 0.090, max z = 2.6
+    k=2 w/RT=+1.0     16: max|r-r0| = 0.251, max z = 10.5
+    k=2 w/RT=+1.0      4: max|r-r0| = 0.189, max z = 7.7
+    k=2 w/RT=+1.0 random: max|r-r0| = 0.040, max z = 1.7
+    k=2 w/RT=+2.0      1: max|r-r0| = 0.261, max z = 8.6
+    k=2 w/RT=+2.0     16: max|r-r0| = 0.694, max z = 31.1
+    k=2 w/RT=+2.0      4: max|r-r0| = 0.618, max z = 29.7
+    k=2 w/RT=+2.0 random: max|r-r0| = 0.044, max z = 2.1
+    k=2 w/RT=+3.0      1: max|r-r0| = 0.588, max z = 19.6
+    k=2 w/RT=+3.0     16: max|r-r0| = 1.740, max z = 65.0
+    k=2 w/RT=+3.0      4: max|r-r0| = 1.487, max z = 33.8
+    k=2 w/RT=+3.0 random: max|r-r0| = 0.041, max z = 1.8
+    k=3 w/RT=+1.0     16: max|r-r0| = 0.269, max z = 9.1
+    k=3 w/RT=+1.0      4: max|r-r0| = 0.249, max z = 8.7
+    k=3 w/RT=+1.0 random: max|r-r0| = 0.035, max z = 0.7
+    k=3 w/RT=+2.0     16: max|r-r0| = 0.843, max z = 27.4
+    k=3 w/RT=+2.0      4: max|r-r0| = 0.762, max z = 18.8
+    k=3 w/RT=+2.0 random: max|r-r0| = 0.138, max z = 3.3
+
+H2/H3  deviation from the two mean fields for theta <= 0.3 (max |r - r_MF|, kJ/mol) and at theta ~ 0.1, 0.3
+    system                 |  vs MF-random           |  vs MF-local            |  r_MC (0.1, 0.3)   r0 (0.1, 0.3)
+    k=1 w/RT=+1.0     16 |  max  1.16  (+0.91, +1.16) |  max  0.05  (+0.02, +0.02) |  (+0.92, +1.19)  (+0.01, +0.03)  [theta 0.112, 0.241]
+    k=1 w/RT=+1.0      4 |  max  1.10  (+0.88, +1.10) |  max  0.07  (+0.00, -0.04) |  (+0.89, +1.13)  (+0.01, +0.03)  [theta 0.111, 0.241]
+    k=1 w/RT=+1.0 random |  max  0.04  (+0.02, -0.02) |  max  1.13  (-0.80, -1.13) |  (+0.02, +0.01)  (+0.01, +0.02)  [theta 0.096, 0.219]
+    k=1 w/RT=+2.0     16 |  max  2.35  (+1.88, +2.35) |  max  0.18  (+0.02, -0.03) |  (+1.89, +2.39)  (+0.01, +0.03)  [theta 0.093, 0.268]
+    k=1 w/RT=+2.0      4 |  max  2.30  (+1.79, +2.30) |  max  0.17  (-0.06, -0.08) |  (+1.80, +2.34)  (+0.01, +0.03)  [theta 0.091, 0.267]
+    k=1 w/RT=+2.0 random |  max  0.16  (+0.09, +0.16) |  max  2.17  (-1.81, -2.17) |  (+0.10, +0.18)  (+0.01, +0.02)  [theta 0.098, 0.222]
+    k=2 w/RT=-1.0     16 |  max  1.26  (-0.80, -1.26) |  max  0.08  (+0.01, -0.01) |  (-0.49, -0.45)  (+0.10, +0.29)  [theta 0.086, 0.206]
+    k=2 w/RT=-1.0      4 |  max  1.24  (-0.71, -1.24) |  max  0.11  (+0.11, +0.01) |  (-0.39, -0.43)  (+0.10, +0.29)  [theta 0.086, 0.206]
+    k=2 w/RT=-1.0 random |  max  0.13  (+0.04, +0.13) |  max  1.40  (+0.90, +1.40) |  (+0.39, +0.99)  (+0.11, +0.32)  [theta 0.096, 0.219]
+    k=2 w/RT=+0.5     16 |  max  0.71  (+0.50, +0.71) |  max  0.03  (-0.01, +0.01) |  (+0.49, +0.77)  (+0.11, +0.34)  [theta 0.102, 0.226]
+    k=2 w/RT=+0.5      4 |  max  0.71  (+0.48, +0.71) |  max  0.09  (-0.03, +0.00) |  (+0.47, +0.76)  (+0.11, +0.34)  [theta 0.102, 0.226]
+    k=2 w/RT=+0.5 random |  max  0.08  (+0.03, +0.02) |  max  0.68  (-0.47, -0.68) |  (+0.02, +0.06)  (+0.11, +0.32)  [theta 0.096, 0.219]
+    k=2 w/RT=+1.0      1 |  max  1.00  (+0.69, +1.00) |  max  0.46  (-0.40, -0.46) |  (+0.54, +0.77)  (+0.12, +0.35)  [theta 0.105, 0.231]
+    k=2 w/RT=+1.0     16 |  max  1.44  (+1.09, +1.44) |  max  0.06  (-0.01, -0.03) |  (+0.94, +1.22)  (+0.12, +0.37)  [theta 0.109, 0.235]
+    k=2 w/RT=+1.0      4 |  max  1.49  (+1.13, +1.49) |  max  0.04  (+0.03, +0.03) |  (+0.98, +1.27)  (+0.12, +0.36)  [theta 0.109, 0.235]
+    k=2 w/RT=+1.0 random |  max  0.04  (-0.00, +0.02) |  max  1.41  (-1.05, -1.41) |  (-0.13, -0.21)  (+0.11, +0.32)  [theta 0.096, 0.219]
+    k=2 w/RT=+2.0      1 |  max  2.16  (+1.49, +2.16) |  max  0.96  (-0.95, -0.96) |  (+1.03, +1.33)  (+0.13, +0.40)  [theta 0.118, 0.247]
+    k=2 w/RT=+2.0     16 |  max  3.11  (+2.23, +3.11) |  max  0.16  (+0.00, -0.05) |  (+1.88, +2.26)  (+0.10, +0.43)  [theta 0.089, 0.257]
+    k=2 w/RT=+2.0      4 |  max  3.01  (+2.08, +3.01) |  max  0.15  (-0.13, -0.15) |  (+1.74, +2.16)  (+0.10, +0.43)  [theta 0.088, 0.256]
+    k=2 w/RT=+2.0 random |  max  0.21  (+0.11, +0.21) |  max  2.80  (-2.18, -2.80) |  (-0.27, -0.57)  (+0.11, +0.33)  [theta 0.098, 0.223]
+    k=2 w/RT=+3.0      1 |  max  3.39  (+2.14, +3.39) |  max  1.61  (-1.53, -1.61) |  (+1.54, +1.85)  (+0.10, +0.46)  [theta 0.094, 0.268]
+    k=2 w/RT=+3.0     16 |  max  5.09  (+3.90, +5.09) |  max  0.33  (+0.07, -0.00) |  (+3.19, +3.49)  (+0.12, +0.51)  [theta 0.111, 0.282]
+    k=2 w/RT=+3.0      4 |  max  4.98  (+3.53, +4.98) |  max  0.29  (-0.29, -0.11) |  (+2.84, +3.39)  (+0.12, +0.51)  [theta 0.109, 0.281]
+    k=2 w/RT=+3.0 random |  max  0.40  (+0.16, +0.40) |  max  4.37  (-3.57, -4.37) |  (-0.48, -0.97)  (+0.11, +0.35)  [theta 0.101, 0.230]
+    k=3 w/RT=+1.0     16 |  max  1.70  (+1.27, +1.70) |  max  0.11  (+0.11, +0.04) |  (+1.27, +1.85)  (+0.54, +1.31)  [theta 0.108, 0.233]
+    k=3 w/RT=+1.0      4 |  max  1.63  (+1.07, +1.63) |  max  0.09  (-0.09, -0.04) |  (+1.07, +1.77)  (+0.54, +1.31)  [theta 0.107, 0.233]
+    k=3 w/RT=+1.0 random |  max  0.09  (-0.03, +0.06) |  max  1.56  (-1.13, -1.56) |  (-0.02, +0.17)  (+0.49, +1.20)  [theta 0.096, 0.220]
+    k=3 w/RT=+2.0     16 |  max  3.77  (+2.33, +3.77) |  max  0.14  (+0.02, +0.07) |  (+1.91, +2.71)  (+0.44, +1.48)  [theta 0.086, 0.254]
+    k=3 w/RT=+2.0      4 |  max  3.54  (+2.31, +3.54) |  max  0.16  (+0.01, -0.16) |  (+1.90, +2.49)  (+0.44, +1.47)  [theta 0.085, 0.253]
+    k=3 w/RT=+2.0 random |  max  0.28  (+0.04, +0.28) |  max  3.22  (-2.39, -3.22) |  (-0.44, -0.71)  (+0.49, +1.24)  [theta 0.097, 0.224]
+
+Site-by-site mean field (each site sees its four actual neighbours; any topography): max |r - r_MF,site| for theta <= 0.3,
+    deviation at theta ~ 0.1 and 0.3, and the deviation of the better of the two limiting forms for comparison
+    k=1 w/RT=+1.0     16: site max  0.05  (+0.03, +0.02)   | best limiting form  0.05   | m_max MC 1.003, site MF 1.000
+    k=1 w/RT=+1.0      4: site max  0.06  (+0.03, -0.00)   | best limiting form  0.07   | m_max MC 1.005, site MF 1.000
+    k=1 w/RT=+1.0 random: site max  0.05  (+0.00, -0.05)   | best limiting form  0.04   | m_max MC 0.995, site MF 0.997
+    k=1 w/RT=+2.0     16: site max  0.18  (+0.04, -0.02)   | best limiting form  0.18   | m_max MC 1.126, site MF 1.134
+    k=1 w/RT=+2.0      4: site max  0.19  (+0.04, +0.01)   | best limiting form  0.17   | m_max MC 1.119, site MF 1.124
+    k=1 w/RT=+2.0 random: site max  0.04  (+0.02, +0.03)   | best limiting form  0.16   | m_max MC 1.002, site MF 0.998
+    k=2 w/RT=-1.0     16: site max  0.07  (+0.01, -0.02)   | best limiting form  0.08   | m_max MC 0.978, site MF 0.982
+    k=2 w/RT=-1.0      4: site max  0.09  (+0.09, -0.02)   | best limiting form  0.11   | m_max MC 0.981, site MF 0.982
+    k=2 w/RT=-1.0 random: site max  0.11  (+0.03, +0.11)   | best limiting form  0.13   | m_max MC 0.990, site MF 0.989
+    k=2 w/RT=+0.5     16: site max  0.03  (-0.01, +0.01)   | best limiting form  0.03   | m_max MC 0.993, site MF 0.995
+    k=2 w/RT=+0.5      4: site max  0.07  (-0.01, +0.02)   | best limiting form  0.09   | m_max MC 0.994, site MF 0.995
+    k=2 w/RT=+0.5 random: site max  0.07  (+0.03, -0.00)   | best limiting form  0.08   | m_max MC 0.991, site MF 0.991
+    k=2 w/RT=+1.0      1: site max  0.04  (+0.01, -0.01)   | best limiting form  0.46   | m_max MC 0.995, site MF 0.997
+    k=2 w/RT=+1.0     16: site max  0.06  (-0.01, -0.02)   | best limiting form  0.06   | m_max MC 1.009, site MF 1.000
+    k=2 w/RT=+1.0      4: site max  0.08  (+0.08, +0.07)   | best limiting form  0.04   | m_max MC 1.005, site MF 0.999
+    k=2 w/RT=+1.0 random: site max  0.04  (-0.01, -0.04)   | best limiting form  0.04   | m_max MC 0.988, site MF 0.991
+    k=2 w/RT=+2.0      1: site max  0.10  (-0.01, +0.02)   | best limiting form  0.96   | m_max MC 1.031, site MF 1.017
+    k=2 w/RT=+2.0     16: site max  0.17  (+0.01, -0.04)   | best limiting form  0.16   | m_max MC 1.098, site MF 1.088
+    k=2 w/RT=+2.0      4: site max  0.14  (-0.00, -0.06)   | best limiting form  0.15   | m_max MC 1.086, site MF 1.077
+    k=2 w/RT=+2.0 random: site max  0.06  (+0.06, +0.02)   | best limiting form  0.21   | m_max MC 0.994, site MF 0.992
+    k=2 w/RT=+3.0      1: site max  0.21  (+0.04, -0.02)   | best limiting form  1.61   | m_max MC 1.117, site MF 1.115
+    k=2 w/RT=+3.0     16: site max  0.39  (+0.09, +0.02)   | best limiting form  0.33   | m_max MC 1.279, site MF 1.338
+    k=2 w/RT=+3.0      4: site max  0.35  (+0.00, +0.00)   | best limiting form  0.29   | m_max MC 1.261, site MF 1.299
+    k=2 w/RT=+3.0 random: site max  0.03  (+0.03, -0.01)   | best limiting form  0.40   | m_max MC 1.001, site MF 0.994
+    k=3 w/RT=+1.0     16: site max  0.11  (+0.11, +0.04)   | best limiting form  0.11   | m_max MC 0.998, site MF 0.999
+    k=3 w/RT=+1.0      4: site max  0.07  (-0.04, +0.01)   | best limiting form  0.09   | m_max MC 0.998, site MF 0.999
+    k=3 w/RT=+1.0 random: site max  0.10  (-0.03, +0.01)   | best limiting form  0.09   | m_max MC 0.991, site MF 0.987
+    k=3 w/RT=+2.0     16: site max  0.16  (+0.02, +0.09)   | best limiting form  0.14   | m_max MC 1.065, site MF 1.068
+    k=3 w/RT=+2.0      4: site max  0.15  (+0.15, -0.02)   | best limiting form  0.16   | m_max MC 1.068, site MF 1.059
+    k=3 w/RT=+2.0 random: site max  0.10  (+0.04, +0.10)   | best limiting form  0.28   | m_max MC 0.985, site MF 0.988
+
+H4  largest slope of the isotherm (m_max +- s.e.; MF predictions); m > 1 is the sign of attraction
+    k=1 w/RT=+1.0     16: m_max = 1.003 +- 0.004 at theta = 0.0010; MF-rand 0.997, MF-loc 1.000
+    k=1 w/RT=+1.0      4: m_max = 1.005 +- 0.004 at theta = 0.0023; MF-rand 0.997, MF-loc 1.000
+    k=1 w/RT=+1.0 random: m_max = 0.995 +- 0.004 at theta = 0.0010; MF-rand 0.997, MF-loc 1.000
+    k=1 w/RT=+2.0     16: m_max = 1.126 +- 0.005 at theta = 0.0353; MF-rand 0.998, MF-loc 1.136
+    k=1 w/RT=+2.0      4: m_max = 1.119 +- 0.005 at theta = 0.0350; MF-rand 0.998, MF-loc 1.135
+    k=1 w/RT=+2.0 random: m_max = 1.002 +- 0.004 at theta = 0.0015; MF-rand 0.998, MF-loc 1.140
+    k=2 w/RT=-1.0     16: m_max = 0.978 +- 0.004 at theta = 0.0010; MF-rand 0.989, MF-loc 0.982
+    k=2 w/RT=-1.0      4: m_max = 0.981 +- 0.005 at theta = 0.0010; MF-rand 0.989, MF-loc 0.982
+    k=2 w/RT=-1.0 random: m_max = 0.990 +- 0.004 at theta = 0.0015; MF-rand 0.989, MF-loc 0.982
+    k=2 w/RT=+0.5     16: m_max = 0.993 +- 0.004 at theta = 0.0010; MF-rand 0.991, MF-loc 0.995
+    k=2 w/RT=+0.5      4: m_max = 0.994 +- 0.003 at theta = 0.0010; MF-rand 0.991, MF-loc 0.995
+    k=2 w/RT=+0.5 random: m_max = 0.991 +- 0.004 at theta = 0.0010; MF-rand 0.991, MF-loc 0.995
+    k=2 w/RT=+1.0      1: m_max = 0.995 +- 0.004 at theta = 0.0023; MF-rand 0.991, MF-loc 1.000
+    k=2 w/RT=+1.0     16: m_max = 1.009 +- 0.004 at theta = 0.0010; MF-rand 0.991, MF-loc 1.000
+    k=2 w/RT=+1.0      4: m_max = 1.005 +- 0.005 at theta = 0.0015; MF-rand 0.991, MF-loc 1.000
+    k=2 w/RT=+1.0 random: m_max = 0.988 +- 0.004 at theta = 0.0015; MF-rand 0.991, MF-loc 1.000
+    k=2 w/RT=+2.0      1: m_max = 1.031 +- 0.004 at theta = 0.0088; MF-rand 0.992, MF-loc 1.093
+    k=2 w/RT=+2.0     16: m_max = 1.098 +- 0.005 at theta = 0.0095; MF-rand 0.992, MF-loc 1.088
+    k=2 w/RT=+2.0      4: m_max = 1.086 +- 0.004 at theta = 0.0094; MF-rand 0.992, MF-loc 1.089
+    k=2 w/RT=+2.0 random: m_max = 0.994 +- 0.004 at theta = 0.0010; MF-rand 0.992, MF-loc 1.095
+    k=2 w/RT=+3.0      1: m_max = 1.117 +- 0.004 at theta = 0.0096; MF-rand 0.993, MF-loc 1.325
+    k=2 w/RT=+3.0     16: m_max = 1.279 +- 0.007 at theta = 0.0117; MF-rand 0.993, MF-loc 1.332
+    k=2 w/RT=+3.0      4: m_max = 1.261 +- 0.005 at theta = 0.0113; MF-rand 0.993, MF-loc 1.333
+    k=2 w/RT=+3.0 random: m_max = 1.001 +- 0.005 at theta = 0.0010; MF-rand 0.993, MF-loc 1.330
+    k=3 w/RT=+1.0     16: m_max = 0.998 +- 0.004 at theta = 0.0024; MF-rand 0.987, MF-loc 0.999
+    k=3 w/RT=+1.0      4: m_max = 0.998 +- 0.004 at theta = 0.0010; MF-rand 0.987, MF-loc 0.999
+    k=3 w/RT=+1.0 random: m_max = 0.991 +- 0.005 at theta = 0.0010; MF-rand 0.987, MF-loc 0.999
+    k=3 w/RT=+2.0     16: m_max = 1.065 +- 0.004 at theta = 0.0039; MF-rand 0.988, MF-loc 1.067
+    k=3 w/RT=+2.0      4: m_max = 1.068 +- 0.004 at theta = 0.0039; MF-rand 0.988, MF-loc 1.067
+    k=3 w/RT=+2.0 random: m_max = 0.985 +- 0.003 at theta = 0.0015; MF-rand 0.988, MF-loc 1.066
+
+Sampling: max tau_int(N) = 1.1 sweeps; points = 960

@@ -1,0 +1,17 @@
+CO2/NaX 31.4 C: 5 heats with theta <= 0.5, a_rec/RT 1.65-3.09
+   lowest theta 0.122 (N= 5): E = 53.5 +- 1.1, k = 1.85 +- 0.16, anchor E - kRT = 48.8 +- 0.7 | first heat 45.5 | 5-heat extrapolation 48.4
+CO2/NaX 32.8 C: 6 heats with theta <= 0.5, a_rec/RT 1.60-3.22
+   lowest theta 0.109 (N= 6): E = 53.5 +- 0.5, k = 1.88 +- 0.07, anchor E - kRT = 48.8 +- 0.3 | first heat 45.7 | 5-heat extrapolation 48.2
+   lowest theta 0.166 (N= 5): E = 54.1 +- 0.5, k = 1.96 +- 0.06, anchor E - kRT = 49.1 +- 0.3 | first heat 44.6 | 5-heat extrapolation 47.8
+CO2/H-ZSM-5 23.9 C: 10 heats with theta <= 0.5, a_rec/RT 1.28-1.82
+   lowest theta 0.035 (N=10): E = 50.7 +- 5.2, k = 5.36 +- 1.33, anchor E - kRT = 37.5 +- 1.9 | first heat 35.7 | 5-heat extrapolation 35.6
+   lowest theta 0.079 (N= 9): E = 44.8 +- 2.0, k = 3.86 +- 0.51, anchor E - kRT = 35.2 +- 0.7 | first heat 32.6 | 5-heat extrapolation 33.7
+   lowest theta 0.133 (N= 8): E = 43.1 +- 2.6, k = 3.46 +- 0.64, anchor E - kRT = 34.6 +- 1.0 | first heat 31.4 | 5-heat extrapolation 33.1
+   lowest theta 0.184 (N= 7): E = 41.0 +- 2.8, k = 2.94 +- 0.69, anchor E - kRT = 33.7 +- 1.1 | first heat 30.5 | 5-heat extrapolation 32.2
+   lowest theta 0.237 (N= 6): E = 38.0 +- 2.7, k = 2.24 +- 0.66, anchor E - kRT = 32.5 +- 1.1 | first heat 29.8 | 5-heat extrapolation 31.2
+CO2/H-ZSM-5 22.5 C: 10 heats with theta <= 0.5, a_rec/RT 1.24-1.69
+   lowest theta 0.023 (N=10): E = 51.8 +- 5.1, k = 5.88 +- 1.36, anchor E - kRT = 37.4 +- 1.7 | first heat 36.2 | 5-heat extrapolation 35.6
+   lowest theta 0.046 (N= 9): E = 46.1 +- 0.8, k = 4.34 +- 0.22, anchor E - kRT = 35.4 +- 0.3 | first heat 32.6 | 5-heat extrapolation 33.5
+   lowest theta 0.079 (N= 8): E = 46.6 +- 1.0, k = 4.48 +- 0.27, anchor E - kRT = 35.6 +- 0.4 | first heat 32.3 | 5-heat extrapolation 33.3
+   lowest theta 0.112 (N= 7): E = 45.3 +- 1.0, k = 4.13 +- 0.27, anchor E - kRT = 35.1 +- 0.4 | first heat 31.1 | 5-heat extrapolation 32.6
+   lowest theta 0.155 (N= 6): E = 46.5 +- 1.9, k = 4.43 +- 0.49, anchor E - kRT = 35.6 +- 0.7 | first heat 30.6 | 5-heat extrapolation 32.1

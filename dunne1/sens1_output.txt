@@ -1,0 +1,8 @@
+SF6   Ns x0.90 = 1.71: omega_H = +6.23, omega_G = -0.06, difference = +6.28 kJ/mol (omega_S = +21 J/mol/K)
+SF6   Ns x1.00 = 1.90: omega_H = +6.92, omega_G = -0.90, difference = +7.82 kJ/mol (omega_S = +26 J/mol/K)
+SF6   Ns x1.10 = 2.09: omega_H = +7.61, omega_G = -1.63, difference = +9.24 kJ/mol (omega_S = +30 J/mol/K)
+SF6   Ns x1.25 = 2.38: omega_H = +8.65, omega_G = -2.60, difference = +11.25 kJ/mol (omega_S = +37 J/mol/K)
+C2H6  Ns x0.90 = 1.87: omega_H = +1.18, omega_G = +2.54, difference = -1.36 kJ/mol (omega_S = -5 J/mol/K)
+C2H6  Ns x1.00 = 2.08: omega_H = +1.31, omega_G = +0.62, difference = +0.69 kJ/mol (omega_S = +2 J/mol/K)
+C2H6  Ns x1.10 = 2.29: omega_H = +1.44, omega_G = -0.40, difference = +1.85 kJ/mol (omega_S = +6 J/mol/K)
+C2H6  Ns x1.25 = 2.60: omega_H = +1.64, omega_G = -1.55, difference = +3.19 kJ/mol (omega_S = +11 J/mol/K)

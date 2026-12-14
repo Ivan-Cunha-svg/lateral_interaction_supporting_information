@@ -1,0 +1,104 @@
+A1  Independent sites (omega = 0), edges Emax = 50, W = 22 kJ/mol, T = 300 K, random lattice, 2000 + nprod sweeps
+    MC vs exact for the same quenched lattice: z = (MC - exact)/s.e.; chi2/dof over the 25 points of each edge
+    k=1:  theta: max|z|=2.18 chi2/dof=0.99  m: max|z|=2.38 chi2/dof=0.93  Q: max|z|=2.15 chi2/dof=1.42  tau_n: max|z|=3.09 chi2/dof=0.94  c: max|z|=2.13 chi2/dof=1.27
+    k=2:  theta: max|z|=2.57 chi2/dof=1.21  m: max|z|=2.27 chi2/dof=0.95  Q: max|z|=1.67 chi2/dof=0.68  tau_n: max|z|=2.33 chi2/dof=1.66  c: max|z|=2.65 chi2/dof=1.50
+    k=3:  theta: max|z|=2.48 chi2/dof=0.75  m: max|z|=2.07 chi2/dof=0.86  Q: max|z|=1.54 chi2/dof=0.82  tau_n: max|z|=2.92 chi2/dof=1.03  c: max|z|=1.33 chi2/dof=0.50
+    Worst absolute deviations MC - exact (kJ/mol): Q 0.045; RT/m 0.061
+    Lattice (exact, same sample) vs continuous distribution, and the linear law Q + k RT/m - Emax:
+      k  theta     L   Q_lat-Q_cont  (RT/m)_lat-(RT/m)_cont   law(MC)            law(exact lattice)  law(continuous)
+      1  1.00e-03  512  -0.000        -0.000                  +0.015 +- 0.029   +0.003             +0.003
+      1  2.82e-03  512  -0.000        -0.000                  +0.015 +- 0.026   +0.003             +0.003
+      1  7.94e-03  256  -0.000        -0.000                  +0.035 +- 0.029   +0.003             +0.003
+      1  2.24e-02  128  -0.000        -0.000                  -0.024 +- 0.015   +0.004             +0.004
+      1  6.30e-02   64  -0.000        -0.000                  +0.005 +- 0.009   +0.006             +0.006
+      1  1.77e-01   64  -0.000        -0.000                  +0.009 +- 0.015   +0.016             +0.016
+      1  5.00e-01   64  -0.000        -0.000                  +0.233 +- 0.030   +0.271             +0.271
+      2  1.00e-03  512  -0.000        +0.000                  -0.032 +- 0.067   +0.029             +0.029
+      2  2.82e-03  512  -0.000        +0.000                  -0.107 +- 0.053   +0.030             +0.030
+      2  7.94e-03  256  -0.000        -0.000                  +0.107 +- 0.049   +0.033             +0.033
+      2  2.24e-02  128  -0.000        -0.000                  +0.009 +- 0.036   +0.042             +0.042
+      2  6.30e-02   64  +0.000        -0.000                  +0.052 +- 0.023   +0.073             +0.073
+      2  1.77e-01   64  +0.000        -0.000                  +0.201 +- 0.028   +0.229             +0.229
+      2  5.00e-01   64  +0.000        -0.000                  +2.145 +- 0.040   +2.125             +2.125
+      3  9.99e-04  512  +0.000        +0.000                  +0.318 +- 0.076   +0.131             +0.131
+      3  2.82e-03  512  +0.000        +0.000                  +0.144 +- 0.077   +0.138             +0.137
+      3  7.94e-03  256  -0.000        -0.000                  +0.136 +- 0.066   +0.155             +0.155
+      3  2.24e-02  128  +0.000        -0.000                  +0.205 +- 0.050   +0.204             +0.205
+      3  6.30e-02   64  +0.000        -0.000                  +0.353 +- 0.032   +0.350             +0.351
+      3  1.77e-01   64  +0.000        -0.000                  +0.927 +- 0.031   +0.917             +0.917
+      3  5.00e-01   64  +0.000        -0.000                  +5.237 +- 0.052   +5.213             +5.213
+    Calorimetric scale a_cal = -dQ/dln n: central differences of the MC heats vs exact tau_n RT/m (kJ/mol):
+      k=1: FD of MC heats vs FD of exact heats: median |dev| 0.027, median s.e. 0.027, chi2/dof 1.40; stencil error |FD(exact) - tau_n RT/m| max 0.083 | direct 3rd-cumulant estimator: median s.e. 0.444, chi2/dof 0.96
+      k=2: FD of MC heats vs FD of exact heats: median |dev| 0.022, median s.e. 0.041, chi2/dof 0.60; stencil error |FD(exact) - tau_n RT/m| max 0.019 | direct 3rd-cumulant estimator: median s.e. 0.525, chi2/dof 1.63
+      k=3: FD of MC heats vs FD of exact heats: median |dev| 0.021, median s.e. 0.041, chi2/dof 0.83; stencil error |FD(exact) - tau_n RT/m| max 0.014 | direct 3rd-cumulant estimator: median s.e. 0.496, chi2/dof 1.08
+    Autocorrelation: max tau_int(N) = 0.52 sweeps; max |drift| (2nd half - 1st half of theta)/s.e. = 2.14
+
+A3  Homogeneous lattice gas, square lattice z = 4, L = 128, T = 300 K; x = ln z + E0/RT, symmetry point x0 = -2 eps/RT
+    eps/RT=0.5: theta(x0+d)+theta(x0-d)-1: max|z|=1.05; Q(theta)+Q(1-theta)-(2E0+omega): max|z|=2.71; max|theta_empty - theta_full| = 0.0001; max tau_int(N) = 1.0
+      max |theta_MC - theta_MF| = 0.015, max |theta_MC - theta_QC| = 0.000; MF/QC multivalued (van der Waals loop) at delta = none
+    eps/RT=1.0: theta(x0+d)+theta(x0-d)-1: max|z|=1.76; Q(theta)+Q(1-theta)-(2E0+omega): max|z|=0.99; max|theta_empty - theta_full| = 0.0001; max tau_int(N) = 2.9
+      max |theta_MC - theta_MF| = 0.148, max |theta_MC - theta_QC| = 0.009; MF/QC multivalued (van der Waals loop) at delta = none
+    eps/RT=1.5: theta(x0+d)+theta(x0-d)-1: max|z|=1.73; Q(theta)+Q(1-theta)-(2E0+omega): max|z|=2.72; max|theta_empty - theta_full| = 0.0002; max tau_int(N) = 30.8
+      max |theta_MC - theta_MF| = 0.112, max |theta_MC - theta_QC| = 0.045; MF/QC multivalued (van der Waals loop) at delta = [-0.25, -0.1, 0.0, 0.1, 0.25]
+    eps/RT=2.0: theta(x0+d)+theta(x0-d)-1: max|z|=2.76; Q(theta)+Q(1-theta)-(2E0+omega): max|z|=2.26; max|theta_empty - theta_full| = 0.9113; max tau_int(N) = 7.2
+      max |theta_MC - theta_MF| = 0.023, max |theta_MC - theta_QC| = 0.009; MF/QC multivalued (van der Waals loop) at delta = [-1.0, -0.5, -0.25, -0.1, -0.05, 0.0, 0.05, 0.1, 0.25, 0.5, 1.0]
+    eps/RT = 2 at x0: exact coexistence (Onsager-Yang, K = eps/4RT = 0.5): theta = 0.0443 and 0.9557
+      start empty: theta = 0.0444 +- 0.0000, m = 4.380, tau_int = 6.4
+      start full : theta = 0.9557 +- 0.0000, m = 0.204, tau_int = 7.2
+
+A2  Fluctuation heat vs Clausius-Clapeyron (isosteres from 282, 300, 318 K; L = 128; same quenched lattice at every T)
+    ln z*(T) = ln z + ln(theta*/theta)/m, quadratic fit of ln(1/z*) vs 1/T; Q_CC = R d ln(1/z*)/d(1/T) at 300 K,
+    c_CC = dQ/dT|n from the curvature. Errors propagated from s.e.(theta).
+      system  theta*  Q_fluct (300 K)      Q_CC               diff/se   c_fluct (J/mol/K)   c_CC (J/mol/K)
+      hom05   0.05      40.375 +- 0.002     40.371 +- 0.004   +0.96       -0.55 +- 0.03       -0.62 +- 0.82
+      hom05   0.10      40.703 +- 0.002     40.701 +- 0.002   +0.84       -0.71 +- 0.10       -1.72 +- 0.59
+      hom05   0.20      41.241 +- 0.002     41.244 +- 0.002   -0.85       -1.20 +- 0.21       -1.82 +- 0.42
+      hom05   0.30      41.701 +- 0.002     41.700 +- 0.002   +0.29       -0.60 +- 0.18       -1.13 +- 0.36
+      hom05   0.40      42.112 +- 0.003     42.109 +- 0.001   +0.92       -0.36 +- 0.26       -0.43 +- 0.36
+      k2w1    0.02      44.208 +- 0.014     44.213 +- 0.005   -0.33      -13.37 +- 1.62      -13.33 +- 1.04
+      k2w1    0.05      43.207 +- 0.014     43.205 +- 0.005   +0.13      -12.71 +- 2.80      -11.74 +- 0.91
+      k2w1    0.10      41.836 +- 0.015     41.845 +- 0.003   -0.63       -6.82 +- 3.18       -7.59 +- 0.57
+      k2w1    0.20      39.709 +- 0.014     39.740 +- 0.003   -2.11       -4.28 +- 3.87       -5.19 +- 0.51
+      k2w1    0.30      38.115 +- 0.011     38.109 +- 0.002   +0.55       -4.62 +- 3.81       -2.54 +- 0.45
+      k2w1    0.40      36.797 +- 0.014     36.772 +- 0.002   +1.80       +1.86 +- 4.81       +0.61 +- 0.45
+
+FS  Finite size and disorder: k = 2, Emax = 50, W = 22, T = 300 K; realizations 4 (L=64), 2 (L=128), 1 (L=256)
+    law = Q + 2 RT/m - Emax (kJ/mol): mean over realizations +- s.e. of that mean (from the spread when n > 1, else jackknife);
+    [mc] = mean jackknife s.e. of one run; z = (law_L - law_256)/combined s.e.; for omega = 0 also MC - exact (same lattice)
+    omega/RT = 0.0, topography random:
+      0.01   L64: +0.025+-0.006 [mc 0.015] mcz=1.7  L128: +0.017+-0.011 [mc 0.034] mcz=1.1  L256: -0.017+-0.065 [mc 0.065] mcz=0.8  z64=+0.7  z128=+0.5
+      0.02   L64: +0.052+-0.005 [mc 0.014] mcz=2.1  L128: +0.054+-0.015 [mc 0.032] mcz=1.0  L256: -0.073+-0.057 [mc 0.057] mcz=2.0  z64=+2.2  z128=+2.2
+      0.05   L64: +0.046+-0.014 [mc 0.020] mcz=2.5  L128: +0.056+-0.004 [mc 0.036] mcz=0.3  L256: +0.063+-0.090 [mc 0.090] mcz=0.0  z64=-0.2  z128=-0.1
+      0.10   L64: +0.093+-0.006 [mc 0.021] mcz=1.7  L128: +0.078+-0.019 [mc 0.050] mcz=1.0  L256: +0.112+-0.087 [mc 0.087] mcz=0.0  z64=-0.2  z128=-0.4
+      0.20   L64: +0.288+-0.008 [mc 0.026] mcz=1.1  L128: +0.323+-0.005 [mc 0.060] mcz=0.8  L256: +0.339+-0.086 [mc 0.086] mcz=0.7  z64=-0.6  z128=-0.2
+      0.30   L64: +0.583+-0.020 [mc 0.033] mcz=1.5  L128: +0.634+-0.071 [mc 0.065] mcz=2.0  L256: +0.700+-0.137 [mc 0.137] mcz=0.8  z64=-0.8  z128=-0.4
+      0.40   L64: +1.142+-0.013 [mc 0.039] mcz=0.8  L128: +1.138+-0.042 [mc 0.081] mcz=0.7  L256: +1.374+-0.174 [mc 0.174] mcz=1.3  z64=-1.3  z128=-1.3
+      0.50   L64: +2.096+-0.013 [mc 0.049] mcz=1.3  L128: +2.083+-0.062 [mc 0.080] mcz=1.3  L256: +2.366+-0.218 [mc 0.218] mcz=1.1  z64=-1.2  z128=-1.2
+    omega/RT = 2.0, topography 16:
+      0.01   L64: +0.851+-0.006 [mc 0.015]  L128: +0.887+-0.013 [mc 0.030]  L256: +0.926+-0.064 [mc 0.064]  z64=-1.2  z128=-0.6
+      0.02   L64: +1.348+-0.014 [mc 0.015]  L128: +1.397+-0.008 [mc 0.029]  L256: +1.329+-0.048 [mc 0.048]  z64=+0.4  z128=+1.4
+      0.05   L64: +1.810+-0.008 [mc 0.020]  L128: +1.801+-0.005 [mc 0.047]  L256: +1.779+-0.052 [mc 0.052]  z64=+0.6  z128=+0.4
+      0.10   L64: +2.060+-0.009 [mc 0.023]  L128: +1.966+-0.020 [mc 0.054]  L256: +2.176+-0.096 [mc 0.096]  z64=-1.2  z128=-2.1
+      0.20   L64: +2.259+-0.026 [mc 0.032]  L128: +2.284+-0.090 [mc 0.070]  L256: +2.743+-0.130 [mc 0.130]  z64=-3.6  z128=-2.9
+      0.30   L64: +2.464+-0.014 [mc 0.038]  L128: +2.584+-0.078 [mc 0.075]  L256: +2.411+-0.113 [mc 0.113]  z64=+0.5  z128=+1.3
+      0.40   L64: +2.795+-0.009 [mc 0.035]  L128: +2.666+-0.094 [mc 0.080]  L256: +2.624+-0.146 [mc 0.146]  z64=+1.2  z128=+0.2
+      0.50   L64: +3.121+-0.017 [mc 0.045]  L128: +3.136+-0.043 [mc 0.100]  L256: +3.013+-0.122 [mc 0.122]  z64=+0.9  z128=+0.9
+    omega/RT = 2.0, topography 4:
+      0.01   L64: +0.796+-0.016 [mc 0.014]  L128: +0.823+-0.025 [mc 0.028]  L256: +0.884+-0.060 [mc 0.060]  z64=-1.4  z128=-0.9
+      0.02   L64: +1.250+-0.021 [mc 0.016]  L128: +1.234+-0.017 [mc 0.027]  L256: +1.273+-0.070 [mc 0.070]  z64=-0.3  z128=-0.5
+      0.05   L64: +1.721+-0.016 [mc 0.023]  L128: +1.700+-0.009 [mc 0.037]  L256: +1.741+-0.089 [mc 0.089]  z64=-0.2  z128=-0.5
+      0.10   L64: +1.942+-0.021 [mc 0.023]  L128: +1.927+-0.037 [mc 0.057]  L256: +1.971+-0.112 [mc 0.112]  z64=-0.3  z128=-0.4
+      0.20   L64: +2.149+-0.033 [mc 0.029]  L128: +2.214+-0.028 [mc 0.068]  L256: +2.102+-0.151 [mc 0.151]  z64=+0.3  z128=+0.7
+      0.30   L64: +2.402+-0.016 [mc 0.031]  L128: +2.440+-0.033 [mc 0.083]  L256: +2.317+-0.125 [mc 0.125]  z64=+0.7  z128=+1.0
+      0.40   L64: +2.699+-0.011 [mc 0.041]  L128: +2.789+-0.014 [mc 0.088]  L256: +2.798+-0.210 [mc 0.210]  z64=-0.5  z128=-0.0
+      0.50   L64: +3.124+-0.025 [mc 0.042]  L128: +3.168+-0.005 [mc 0.096]  L256: +3.135+-0.229 [mc 0.229]  z64=-0.0  z128=+0.1
+    omega/RT = 2.0, topography random:
+      0.01   L64: -0.021+-0.006 [mc 0.015]  L128: -0.015+-0.039 [mc 0.027]  L256: +0.000+-0.059 [mc 0.059]  z64=-0.3  z128=-0.2
+      0.02   L64: -0.051+-0.005 [mc 0.015]  L128: -0.059+-0.055 [mc 0.030]  L256: +0.041+-0.061 [mc 0.061]  z64=-1.5  z128=-1.2
+      0.05   L64: -0.171+-0.023 [mc 0.017]  L128: -0.201+-0.014 [mc 0.031]  L256: -0.326+-0.064 [mc 0.064]  z64=+2.3  z128=+1.9
+      0.10   L64: -0.360+-0.035 [mc 0.020]  L128: -0.298+-0.012 [mc 0.044]  L256: -0.353+-0.073 [mc 0.073]  z64=-0.1  z128=+0.7
+      0.20   L64: -0.617+-0.033 [mc 0.029]  L128: -0.537+-0.024 [mc 0.057]  L256: -0.657+-0.083 [mc 0.083]  z64=+0.4  z128=+1.4
+      0.30   L64: -0.650+-0.022 [mc 0.024]  L128: -0.619+-0.039 [mc 0.056]  L256: -0.788+-0.095 [mc 0.095]  z64=+1.4  z128=+1.6
+      0.40   L64: -0.449+-0.026 [mc 0.030]  L128: -0.484+-0.015 [mc 0.061]  L256: -0.386+-0.137 [mc 0.137]  z64=-0.4  z128=-0.7
+      0.50   L64: +0.069+-0.013 [mc 0.036]  L128: +0.122+-0.084 [mc 0.061]  L256: -0.019+-0.103 [mc 0.103]  z64=+0.8  z128=+1.1
+    largest |z| against L = 256: omega 0.0 random L=64: 2.2; omega 0.0 random L=128: 2.2; omega 2.0 16 L=64: 3.6; omega 2.0 16 L=128: 2.9; omega 2.0 4 L=64: 1.4; omega 2.0 4 L=128: 1.0; omega 2.0 random L=64: 2.3; omega 2.0 random L=128: 1.9

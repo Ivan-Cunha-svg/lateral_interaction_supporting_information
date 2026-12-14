@@ -1,0 +1,132 @@
+===== survey1_output.txt =====
+(1) isotherms (adsorption points): slope range, largest z = (m-1)/sigma_m, a_rec/RT range
+  T5 C2H6   23.03 C N=27  n 0.0310-1.837  m 0.163-0.996  max z  -0.1 (m = 0.996 +- 0.031 at n = 0.0310)  a/RT 1.00-6.14
+  T5 C2H6   23.31 C N=18  n 0.0770-1.341  m 0.379-0.948  max z  -2.5 (m = 0.948 +- 0.021 at n = 0.0770)  a/RT 1.05-2.64
+  T5 C2H6   22.95 C N=18  n 0.0750-1.336  m 0.393-0.946  max z  -2.7 (m = 0.946 +- 0.020 at n = 0.0750)  a/RT 1.06-2.55
+  T5 O2     32.30 C N=26  n 0.0055-0.149  m 0.930-0.991  max z  -0.2 (m = 0.946 +- 0.301 at n = 0.1435)  a/RT 1.01-1.07
+  T5 CO2    30.60 C N=19  n 0.1830-1.376  m 0.524-0.787  max z  -3.0 (m = 0.525 +- 0.159 at n = 1.3760)  a/RT 1.27-1.91
+  T5 N2     22.95 C N=22  n 0.0069-0.190  m 0.874-0.968  max z  -0.3 (m = 0.911 +- 0.269 at n = 0.1810)  a/RT 1.03-1.14
+  T5 Ar     32.60 C N=23  n 0.0112-0.133  m 0.950-1.006  max z  +0.2 (m = 1.006 +- 0.028 at n = 0.0169)  a/RT 0.99-1.05
+  T5 SF6    31.79 C N=22  n 0.0440-1.294  m 0.396-0.954  max z  -1.1 (m = 0.954 +- 0.043 at n = 0.0440)  a/RT 1.05-2.53
+  T5 CH4    23.07 C N=31  n 0.0070-0.645  m 0.737-0.971  max z  -0.8 (m = 0.740 +- 0.327 at n = 0.6260)  a/RT 1.03-1.36
+  T6 SF6    40.41 C N=12  n 0.2160-1.643  m 0.129-0.678  max z -16.4 (m = 0.129 +- 0.053 at n = 1.6060)  a/RT 1.48-7.76
+  T6 SF6    59.25 C N=11  n 0.0710-1.470  m 0.217-0.862  max z  -7.2 (m = 0.862 +- 0.019 at n = 0.0710)  a/RT 1.16-4.62
+  T6 C2H6   40.57 C N=13  n 0.1870-1.738  m 0.138-0.823  max z -11.4 (m = 0.138 +- 0.075 at n = 1.7060)  a/RT 1.21-7.25
+  T6 C2H6   59.92 C N=14  n 0.1310-1.482  m 0.243-0.887  max z  -5.5 (m = 0.887 +- 0.021 at n = 0.1310)  a/RT 1.13-4.12
+  T6 CH4    40.12 C N=20  n 0.0363-0.452  m 0.800-0.940  max z  -1.4 (m = 0.936 +- 0.047 at n = 0.0363)  a/RT 1.06-1.25
+  T6 CH4    40.67 C N=12  n 0.0192-0.505  m 0.784-0.911  max z  -3.5 (m = 0.784 +- 0.061 at n = 0.5050)  a/RT 1.10-1.27
+  T6 CH4    40.73 C N=13  n 0.0190-0.530  m 0.757-0.921  max z  -3.7 (m = 0.896 +- 0.028 at n = 0.2435)  a/RT 1.09-1.32
+  T6 CH4    61.24 C N=19  n 0.0104-0.313  m 0.831-0.984  max z  -0.4 (m = 0.984 +- 0.042 at n = 0.0697)  a/RT 1.02-1.20
+  T6 CO2    40.69 C N=14  n 0.1510-1.399  m 0.505-0.754  max z  -5.4 (m = 0.505 +- 0.091 at n = 1.3190)  a/RT 1.33-1.98
+  T6 CO2    61.18 C N=13  n 0.1660-0.975  m 0.622-0.790  max z  -4.9 (m = 0.624 +- 0.077 at n = 0.9750)  a/RT 1.27-1.61
+  T6 N2     61.46 C N= 9  n 0.0045-0.112  m 0.913-0.947  max z  -0.6 (m = 0.936 +- 0.104 at n = 0.1001)  a/RT 1.06-1.09
+  T6 N2     71.57 C N=16  n 0.0070-0.087  m 0.879-0.932  max z  -1.4 (m = 0.879 +- 0.089 at n = 0.0871)  a/RT 1.07-1.14
+  T6 Ar     33.36 C N= 9  n 0.0266-0.194  m 0.898-1.070  max z  +0.8 (m = 1.070 +- 0.086 at n = 0.1629)  a/RT 0.93-1.11
+  T6 Ar     51.63 C N= 9  n 0.0196-0.132  m 0.895-0.965  max z  -1.0 (m = 0.897 +- 0.108 at n = 0.1191)  a/RT 1.04-1.12
+  T6 Ar     70.51 C N= 8  n 0.0112-0.094  m 0.893-0.945  max z  -1.4 (m = 0.894 +- 0.078 at n = 0.0815)  a/RT 1.06-1.12
+(2) heats (adsorption doses, heat at mid-dose loading): Q = Q0 + s n
+  Ar    N=22 n_mid 0.006-0.130  Q0 = 15.76 +- 0.26  s = -0.23 +- 3.30 kJ/mol per mmol/g (-0.1 sigma)  rms 0.57  curvature -312.31 +- 183.70
+  O2    N=23 n_mid 0.003-0.146  Q0 = 15.61 +- 0.23  s = +9.14 +- 2.69 kJ/mol per mmol/g (+3.4 sigma)  rms 0.57  curvature -5.57 +- 149.54
+  N2    N=20 n_mid 0.011-0.185  Q0 = 17.42 +- 0.26  s = +2.16 +- 2.30 kJ/mol per mmol/g (+0.9 sigma)  rms 0.54  curvature +8.56 +- 99.43
+  CH4   N=29 n_mid 0.004-0.635  Q0 = 20.90 +- 0.12  s = +0.57 +- 0.29 kJ/mol per mmol/g (+1.9 sigma)  rms 0.31  curvature +5.23 +- 3.45
+  CO2   N=16 n_mid 0.304-1.299  Q0 = 27.24 +- 0.18  s = +0.55 +- 0.21 kJ/mol per mmol/g (+2.7 sigma)  rms 0.25  curvature +2.83 +- 1.37
+  C2H6  N=58 n_mid 0.037-1.820  Q0 = 31.10 +- 0.10  s = +0.63 +- 0.10 kJ/mol per mmol/g (+6.5 sigma)  rms 0.37  curvature -1.03 +- 0.37
+  SF6   N=19 n_mid 0.052-1.252  Q0 = 34.44 +- 0.34  s = +3.64 +- 0.53 kJ/mol per mmol/g (+6.9 sigma)  rms 0.93  curvature -4.28 +- 3.60
+
+===== fits1_output.txt =====
+SF6  (calorimetry at 304.9 K)
+  (B) Ns = 1.90 +- 0.02 (calorimeter), 1.90 +- 0.02 (volumetric) mmol/g [one common capacity]; omega_G: 305 K (T5): -0.90 +- 0.12; 314 K (T6): -1.34 +- 0.23; 332 K (T6): -2.07 +- 0.17 kJ/mol; rms ln P 0.035
+  (C) calorimetry: E = 34.44 +- 0.34; slope +3.64 +- 0.53 kJ/mol per mmol/g; omega_H(cal) = +6.9 +- 1.0 kJ/mol; sigma_Q = 0.93
+      entropy, two readings on the calorimeter sample: omega_H - omega_G = +7.8 +- 1.0 kJ/mol, omega_S = +26 +- 3 J/mol/K; volumetric pair (314, 332 K): omega_S = +40 +- 16 J/mol/K
+      slope of the isotherm near half coverage (4 points, theta 0.45-0.59): m = 0.49; Langmuir 0.50; mean field with omega_G = omega_H(cal): 1.57
+  (D) plane, no capacity (N=19, a/RT 1.05-2.52): E = 33.52 [31.69, 34.38]; omega_H = +8.2 [+7.6, +10.6]; omega_G = +0.88 [-0.94, +2.30] kJ/mol; chi2/N = 0.83; implied capacity: median 1.14 [quartiles 0.92, 1.69] mmol/g
+C2H6  (calorimetry at 296.2 K)
+  (B) Ns = 2.08 +- 0.01 (calorimeter), 1.95 +- 0.01 (volumetric) mmol/g; omega_G: 296 K (T5): +0.60 +- 0.04; 314 K (T6): +0.60 +- 0.09; 333 K (T6): +0.20 +- 0.07 kJ/mol; rms ln P 0.016
+  (C) calorimetry: E = 31.10 +- 0.10; slope +0.63 +- 0.10 kJ/mol per mmol/g; omega_H(cal) = +1.3 +- 0.2 kJ/mol; sigma_Q = 0.37
+      entropy, two readings on the calorimeter sample: omega_H - omega_G = +0.7 +- 0.2 kJ/mol, omega_S = +2 +- 1 J/mol/K; volumetric pair (314, 333 K): omega_S = +21 +- 6 J/mol/K
+      slope of the isotherm near half coverage (4 points, theta 0.48-0.52): m = 0.53; Langmuir 0.50; mean field with omega_G = omega_H(cal): 0.58
+  (D) plane, no capacity (N=58, a/RT 1.04-6.12): E = 30.96 [30.71, 31.07]; omega_H = +1.7 [+1.5, +2.1]; omega_G = +0.71 [-0.20, +1.89] kJ/mol; chi2/N = 0.71; implied capacity: median 2.03 [quartiles 1.98, 2.08] mmol/g
+(E) straight line in the plane, Q = E + c (a_rec - RT); doses with a_rec/RT <= 2
+  Ar    305.8 K N=22 a/RT 0.99-1.05: E = 15.65 [15.46, 15.88] kJ/mol; c = +2.37 [-0.25, +5.11]; if omega_S = 0: omega = +0.70 [-0.33, +0.84] RT
+  O2    305.4 K N=23 a/RT 1.01-1.07: E = 15.49 [15.13, 15.71] kJ/mol; c = +6.36 [+4.23, +9.42]; if omega_S = 0: omega = +0.86 [+0.81, +0.90] RT
+  N2    296.1 K N=20 a/RT 1.03-1.14: E = 17.36 [17.14, 17.66] kJ/mol; c = +1.48 [-0.24, +2.79]; if omega_S = 0: omega = +0.60 [-0.31, +0.74] RT
+  CH4   296.2 K N=29 a/RT 1.03-1.35: E = 20.90 [20.80, 21.01] kJ/mol; c = +0.40 [+0.17, +0.56]; if omega_S = 0: omega = +0.29 [+0.15, +0.36] RT
+  CO2   303.8 K N=16 a/RT 1.28-1.87: E = 27.17 [27.01, 27.31] kJ/mol; c = +0.41 [+0.30, +0.52]; if omega_S = 0: omega = +0.29 [+0.23, +0.34] RT
+  C2H6  296.2 K N=38 a/RT 1.04-1.96: E = 31.05 [30.96, 31.15] kJ/mol; c = +0.42 [+0.34, +0.49]; if omega_S = 0: omega = +0.30 [+0.25, +0.33] RT
+  SF6   304.9 K N=15 a/RT 1.05-1.89: E = 34.23 [33.59, 34.65] kJ/mol; c = +1.79 [+1.52, +2.26]; if omega_S = 0: omega = +0.64 [+0.60, +0.69] RT
+
+===== clapeyron1_output_t6.txt =====
+isotherms used: Table 6 only (volumetric apparatus)
+SF6   T = 314, 332 K, n <= 1.30 (15 isotherm points); calorimetry (19 doses, n 0.052-1.252): Q(0) = 34.44 +- 0.34, slope +3.64 +- 0.53 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.031 | Qst(0) = 35.30 +- 1.65 | Qst(mid) = 37.96 +- 0.81 [cal 36.82] | mean slope +4.08 +- 1.98
+      virial J=2: rms ln P 0.016 | Qst(0) = 33.34 +- 1.56 | Qst(mid) = 37.90 +- 0.68 [cal 36.82] | mean slope +5.78 +- 1.13
+      virial J=3: rms ln P 0.004 | Qst(0) = 34.44 +- 0.76 | Qst(mid) = 37.51 +- 0.17 [cal 36.82] | mean slope +5.05 +- 0.57
+C2H6  T = 314, 333 K, n <= 1.40 (18 isotherm points); calorimetry (49 doses, n 0.037-1.341): Q(0) = 30.93 +- 0.09, slope +0.93 +- 0.11 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.069 | Qst(0) = 30.09 +- 3.43 | Qst(mid) = 32.62 +- 1.58 [cal 31.57] | mean slope +3.68 +- 3.96
+      virial J=2: rms ln P 0.020 | Qst(0) = 31.58 +- 1.74 | Qst(mid) = 32.06 +- 0.68 [cal 31.57] | mean slope +2.71 +- 1.22
+      virial J=3: rms ln P 0.003 | Qst(0) = 31.58 +- 0.55 | Qst(mid) = 32.03 +- 0.12 [cal 31.57] | mean slope +2.50 +- 0.42
+CO2   T = 314, 334 K, n <= 1.40 (27 isotherm points); calorimetry (16 doses, n 0.304-1.299): Q(0) = 27.24 +- 0.18, slope +0.55 +- 0.21 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.030 | Qst(0) = 27.40 +- 1.11 | Qst(mid) = 28.24 +- 0.61 [cal 27.68] | mean slope +1.05 +- 1.63
+      virial J=2: rms ln P 0.022 | Qst(0) = 27.66 +- 1.63 | Qst(mid) = 27.08 +- 0.54 [cal 27.68] | mean slope -3.79 +- 2.48
+      virial J=3: rms ln P 0.009 | Qst(0) = 29.58 +- 1.42 | Qst(mid) = 26.77 +- 0.27 [cal 27.68] | mean slope +5.80 +- 2.92
+CH4   T = 313, 314, 334 K, n <= 0.65 (64 isotherm points); calorimetry (29 doses, n 0.004-0.635): Q(0) = 20.90 +- 0.12, slope +0.57 +- 0.29 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.023 | Qst(0) = 22.03 +- 0.46 | Qst(mid) = 22.61 +- 0.58 [cal 21.09] | mean slope +1.82 +- 2.71
+      virial J=2: rms ln P 0.020 | Qst(0) = 22.72 +- 0.60 | Qst(mid) = 21.47 +- 0.70 [cal 21.09] | mean slope -5.77 +- 9.08
+      virial J=3: rms ln P 0.016 | Qst(0) = 23.66 +- 0.73 | Qst(mid) = 22.29 +- 0.70 [cal 21.09] | mean slope +28.38 +- 43.76
+N2    T = 335, 345 K, n <= 0.20 (25 isotherm points); calorimetry (20 doses, n 0.011-0.185): Q(0) = 17.42 +- 0.26, slope +2.16 +- 2.30 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.029 | Qst(0) = 19.05 +- 2.06 | Qst(mid) = 26.48 +- 2.28 [cal 17.63] | mean slope +75.53 +- 36.76
+      virial J=2: rms ln P 0.018 | Qst(0) = 20.25 +- 1.89 | Qst(mid) = 21.24 +- 2.32 [cal 17.63] | mean slope -13.33 +- 101.52
+      virial J=3: rms ln P 0.010 | Qst(0) = 21.18 +- 1.64 | Qst(mid) = 28.32 +- 2.17 [cal 17.63] | mean slope +398.29 +- 327.17
+Ar    T = 307, 325, 344 K, n <= 0.20 (26 isotherm points); calorimetry (22 doses, n 0.006-0.130): Q(0) = 15.76 +- 0.26, slope -0.23 +- 3.30 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.017 | Qst(0) = 14.88 +- 0.41 | Qst(mid) = 16.16 +- 0.22 [cal 15.74] | mean slope +18.93 +- 4.91
+      virial J=2: rms ln P 0.014 | Qst(0) = 14.99 +- 0.56 | Qst(mid) = 16.27 +- 0.20 [cal 15.74] | mean slope +6.51 +- 5.75
+      virial J=3: rms ln P 0.011 | Qst(0) = 13.33 +- 0.78 | Qst(mid) = 16.63 +- 0.20 [cal 15.74] | mean slope +12.76 +- 6.36
+
+===== clapeyron1_output.txt =====
+isotherms used: Tables 5 and 6 together (two apparatuses)
+SF6   T = 305, 314, 332 K, n <= 1.30 (37 isotherm points); calorimetry (19 doses, n 0.052-1.252): Q(0) = 34.44 +- 0.34, slope +3.64 +- 0.53 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.027 | Qst(0) = 34.93 +- 0.54 | Qst(mid) = 39.49 +- 0.34 [cal 36.82] | mean slope +6.98 +- 0.81
+      virial J=2: rms ln P 0.022 | Qst(0) = 36.23 +- 0.68 | Qst(mid) = 38.72 +- 0.47 [cal 36.82] | mean slope +6.86 +- 0.67
+      virial J=3: rms ln P 0.021 | Qst(0) = 35.55 +- 0.94 | Qst(mid) = 38.67 +- 0.44 [cal 36.82] | mean slope +7.38 +- 0.84
+C2H6  T = 296, 314, 333 K, n <= 1.40 (72 isotherm points); calorimetry (49 doses, n 0.037-1.341): Q(0) = 30.93 +- 0.09, slope +0.93 +- 0.11 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.058 | Qst(0) = 30.15 +- 0.85 | Qst(mid) = 33.56 +- 0.41 [cal 31.57] | mean slope +4.94 +- 0.99
+      virial J=2: rms ln P 0.016 | Qst(0) = 32.14 +- 0.41 | Qst(mid) = 33.44 +- 0.17 [cal 31.57] | mean slope +3.35 +- 0.30
+      virial J=3: rms ln P 0.013 | Qst(0) = 30.64 +- 0.52 | Qst(mid) = 33.57 +- 0.14 [cal 31.57] | mean slope +4.34 +- 0.39
+CO2   T = 304, 314, 334 K, n <= 1.40 (46 isotherm points); calorimetry (16 doses, n 0.304-1.299): Q(0) = 27.24 +- 0.18, slope +0.55 +- 0.21 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.034 | Qst(0) = 26.72 +- 0.79 | Qst(mid) = 30.62 +- 0.41 [cal 27.68] | mean slope +4.86 +- 1.14
+      virial J=2: rms ln P 0.032 | Qst(0) = 29.57 +- 1.42 | Qst(mid) = 29.94 +- 0.46 [cal 27.68] | mean slope +6.07 +- 1.51
+      virial J=3: rms ln P 0.024 | Qst(0) = 27.86 +- 1.99 | Qst(mid) = 29.46 +- 0.37 [cal 27.68] | mean slope +7.87 +- 1.26
+CH4   T = 296, 313, 314, 334 K, n <= 0.65 (95 isotherm points); calorimetry (29 doses, n 0.004-0.635): Q(0) = 20.90 +- 0.12, slope +0.57 +- 0.29 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.020 | Qst(0) = 21.06 +- 0.22 | Qst(mid) = 22.79 +- 0.18 [cal 21.09] | mean slope +5.42 +- 0.85
+      virial J=2: rms ln P 0.019 | Qst(0) = 21.07 +- 0.29 | Qst(mid) = 22.60 +- 0.21 [cal 21.09] | mean slope +1.91 +- 1.33
+      virial J=3: rms ln P 0.018 | Qst(0) = 21.15 +- 0.35 | Qst(mid) = 22.29 +- 0.22 [cal 21.09] | mean slope +8.60 +- 2.67
+N2    T = 296, 335, 345 K, n <= 0.20 (47 isotherm points); calorimetry (20 doses, n 0.011-0.185): Q(0) = 17.42 +- 0.26, slope +2.16 +- 2.30 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.032 | Qst(0) = 15.28 +- 0.32 | Qst(mid) = 17.63 +- 0.28 [cal 17.63] | mean slope +23.85 +- 4.51
+      virial J=2: rms ln P 0.022 | Qst(0) = 14.48 +- 0.34 | Qst(mid) = 16.58 +- 0.26 [cal 17.63] | mean slope -41.37 +- 9.84
+      virial J=3: rms ln P 0.020 | Qst(0) = 14.28 +- 0.47 | Qst(mid) = 16.57 +- 0.24 [cal 17.63] | mean slope +42.65 +- 35.29
+Ar    T = 306, 307, 325, 344 K, n <= 0.20 (49 isotherm points); calorimetry (22 doses, n 0.006-0.130): Q(0) = 15.76 +- 0.26, slope -0.23 +- 3.30 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.024 | Qst(0) = 15.50 +- 0.43 | Qst(mid) = 17.10 +- 0.21 [cal 15.74] | mean slope +23.60 +- 6.13
+      virial J=2: rms ln P 0.023 | Qst(0) = 14.53 +- 0.66 | Qst(mid) = 17.38 +- 0.26 [cal 15.74] | mean slope +25.83 +- 6.52
+      virial J=3: rms ln P 0.023 | Qst(0) = 14.01 +- 1.06 | Qst(mid) = 17.48 +- 0.28 [cal 15.74] | mean slope +27.93 +- 9.86
+
+===== sens1_output.txt =====
+SF6   Ns x0.90 = 1.71: omega_H = +6.23, omega_G = -0.06, difference = +6.28 kJ/mol (omega_S = +21 J/mol/K)
+SF6   Ns x1.00 = 1.90: omega_H = +6.92, omega_G = -0.90, difference = +7.82 kJ/mol (omega_S = +26 J/mol/K)
+SF6   Ns x1.10 = 2.09: omega_H = +7.61, omega_G = -1.63, difference = +9.24 kJ/mol (omega_S = +30 J/mol/K)
+SF6   Ns x1.25 = 2.38: omega_H = +8.65, omega_G = -2.60, difference = +11.25 kJ/mol (omega_S = +37 J/mol/K)
+C2H6  Ns x0.90 = 1.87: omega_H = +1.18, omega_G = +2.54, difference = -1.36 kJ/mol (omega_S = -5 J/mol/K)
+C2H6  Ns x1.00 = 2.08: omega_H = +1.31, omega_G = +0.62, difference = +0.69 kJ/mol (omega_S = +2 J/mol/K)
+C2H6  Ns x1.10 = 2.29: omega_H = +1.44, omega_G = -0.40, difference = +1.85 kJ/mol (omega_S = +6 J/mol/K)
+C2H6  Ns x1.25 = 2.60: omega_H = +1.64, omega_G = -1.55, difference = +3.19 kJ/mol (omega_S = +11 J/mol/K)
+
+===== verify1_output.txt =====
+C2H6-like: true Ns 2.05, E 31.0, omega_H 1.5, omega_G 0.65, sigma_Q 0.37
+   (C) E 31.00 [30.88, 31.09]; omega_H 1.49 [1.28, 1.73]
+   (D) E 30.89 [30.62, 31.12]; omega_H 1.72 [1.47, 2.02]; omega_G 0.55 [-1.38, 2.38]; implied capacity 2.05 [1.61, 2.78]
+SF6-like: true Ns 1.90, E 34.4, omega_H 7.0, omega_G -0.90, sigma_Q 0.93
+   (C) E 34.38 [34.12, 34.77]; omega_H 7.07 [5.66, 7.87]
+   (D) E 34.44 [33.39, 34.82]; omega_H 8.20 [6.67, 16.89]; omega_G -1.92 [-13.06, 2.10]; implied capacity 2.09 [1.02, 5.48]
+SF6-like, no entropy: true Ns 1.90, E 34.4, omega_H 2.0, omega_G 2.00, sigma_Q 0.93
+   (C) E 34.38 [34.06, 34.74]; omega_H 2.00 [1.02, 3.20]
+   (D) E 34.29 [33.89, 34.72]; omega_H 2.83 [1.28, 5.35]; omega_G 2.53 [-13.24, 2.53]; implied capacity 1.70 [1.58, 9.24]
+

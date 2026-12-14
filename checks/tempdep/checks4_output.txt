@@ -1,0 +1,4 @@
+isosteric enthalpy-entropy line across loadings (exponential tail a_E = 8, E >= 10, S = -c(E-10)/T0)
+  c = +0.30: slope dH/dS across loadings =   1020.7 K   (T_c = T0/c =   1000.0 K)
+  c = +0.15: slope dH/dS across loadings =   2020.8 K   (T_c = T0/c =   2000.0 K)
+  c = -0.30: slope dH/dS across loadings =   -999.9 K   (T_c = T0/c =  -1000.0 K)

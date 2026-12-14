@@ -1,0 +1,13 @@
+(a) k = -dQ/da_rec before | after the end of the fall (a/RT ranges)
+  CO2/NaX 31.4           before: k = 1.53 +- 0.15 (n=9, a/RT 1.60-4.50) | after: k = -0.11 +- 0.06 (n=5, a/RT 5.0-6.7)
+  CO2/NaX 32.8           before: k = 1.48 +- 0.13 (n=10, a/RT 1.60-4.50) | after: -
+  C2H6/Na-ZSM-5 22.6     before: k = 1.77 +- 0.43 (n=6, a/RT 1.20-1.75) | after: k = -0.00 +- 0.01 (n=12, a/RT 1.8-7.4)
+  C2H6/H-ZSM-5 21.3      before: k = 7.55 +- nan (n=2, a/RT 1.10-1.20) | after: k = -0.01 +- 0.02 (n=16, a/RT 1.2-6.8)
+  SF6/Na-ZSM-5 22.2      before: k = 3.83 +- 1.53 (n=5, a/RT 1.30-1.60) | after: k = -0.13 +- 0.04 (n=11, a/RT 1.7-5.7)
+  CH4/Na-ZSM-5 23.3      before: k = 3.34 +- 0.60 (n=12, a/RT 0.00-9.00) | after: -
+  CO2/H-ZSM-5 23.9       before: k = 1.28 +- 0.30 (n=19, a/RT 0.00-9.00) | after: -
+(b) rising segments: Q(theta) linear slope dQ/dtheta and quadratic curvature d2Q/dtheta2 (sigma_Q = 0.5 kJ/mol)
+  SF6/NaX 31.6           theta 0.09-1.00 n=13: dQ/dtheta = 10.5 kJ/mol; curvature 2a = +27.7 +- 3.9 kJ/mol; chi2 line 56.2, quadratic 5.7
+  C2H6/NaX 32.4          theta 0.14-0.92 n=12: dQ/dtheta = 7.9 kJ/mol; curvature 2a = +16.4 +- 5.5 kJ/mol; chi2 line 10.9, quadratic 1.9
+  SF6/H-ZSM-5 21.7       theta 0.07-0.84 n=12: dQ/dtheta = 4.2 kJ/mol; curvature 2a = -3.8 +- 5.8 kJ/mol; chi2 line 1.3, quadratic 0.9
+  SF6/Na-ZSM-5 22.2      theta 0.31-0.97 n=10: dQ/dtheta = 2.2 kJ/mol; curvature 2a = -8.4 +- 10.1 kJ/mol; chi2 line 1.3, quadratic 0.6

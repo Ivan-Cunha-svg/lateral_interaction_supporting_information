@@ -1,0 +1,25 @@
+isotherms used: Tables 5 and 6 together (two apparatuses)
+SF6   T = 305, 314, 332 K, n <= 1.30 (37 isotherm points); calorimetry (19 doses, n 0.052-1.252): Q(0) = 34.44 +- 0.34, slope +3.64 +- 0.53 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.027 | Qst(0) = 34.93 +- 0.54 | Qst(mid) = 39.49 +- 0.34 [cal 36.82] | mean slope +6.98 +- 0.81
+      virial J=2: rms ln P 0.022 | Qst(0) = 36.23 +- 0.68 | Qst(mid) = 38.72 +- 0.47 [cal 36.82] | mean slope +6.86 +- 0.67
+      virial J=3: rms ln P 0.021 | Qst(0) = 35.55 +- 0.94 | Qst(mid) = 38.67 +- 0.44 [cal 36.82] | mean slope +7.38 +- 0.84
+C2H6  T = 296, 314, 333 K, n <= 1.40 (72 isotherm points); calorimetry (49 doses, n 0.037-1.341): Q(0) = 30.93 +- 0.09, slope +0.93 +- 0.11 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.058 | Qst(0) = 30.15 +- 0.85 | Qst(mid) = 33.56 +- 0.41 [cal 31.57] | mean slope +4.94 +- 0.99
+      virial J=2: rms ln P 0.016 | Qst(0) = 32.14 +- 0.41 | Qst(mid) = 33.44 +- 0.17 [cal 31.57] | mean slope +3.35 +- 0.30
+      virial J=3: rms ln P 0.013 | Qst(0) = 30.64 +- 0.52 | Qst(mid) = 33.57 +- 0.14 [cal 31.57] | mean slope +4.34 +- 0.39
+CO2   T = 304, 314, 334 K, n <= 1.40 (46 isotherm points); calorimetry (16 doses, n 0.304-1.299): Q(0) = 27.24 +- 0.18, slope +0.55 +- 0.21 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.034 | Qst(0) = 26.72 +- 0.79 | Qst(mid) = 30.62 +- 0.41 [cal 27.68] | mean slope +4.86 +- 1.14
+      virial J=2: rms ln P 0.032 | Qst(0) = 29.57 +- 1.42 | Qst(mid) = 29.94 +- 0.46 [cal 27.68] | mean slope +6.07 +- 1.51
+      virial J=3: rms ln P 0.024 | Qst(0) = 27.86 +- 1.99 | Qst(mid) = 29.46 +- 0.37 [cal 27.68] | mean slope +7.87 +- 1.26
+CH4   T = 296, 313, 314, 334 K, n <= 0.65 (95 isotherm points); calorimetry (29 doses, n 0.004-0.635): Q(0) = 20.90 +- 0.12, slope +0.57 +- 0.29 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.020 | Qst(0) = 21.06 +- 0.22 | Qst(mid) = 22.79 +- 0.18 [cal 21.09] | mean slope +5.42 +- 0.85
+      virial J=2: rms ln P 0.019 | Qst(0) = 21.07 +- 0.29 | Qst(mid) = 22.60 +- 0.21 [cal 21.09] | mean slope +1.91 +- 1.33
+      virial J=3: rms ln P 0.018 | Qst(0) = 21.15 +- 0.35 | Qst(mid) = 22.29 +- 0.22 [cal 21.09] | mean slope +8.60 +- 2.67
+N2    T = 296, 335, 345 K, n <= 0.20 (47 isotherm points); calorimetry (20 doses, n 0.011-0.185): Q(0) = 17.42 +- 0.26, slope +2.16 +- 2.30 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.032 | Qst(0) = 15.28 +- 0.32 | Qst(mid) = 17.63 +- 0.28 [cal 17.63] | mean slope +23.85 +- 4.51
+      virial J=2: rms ln P 0.022 | Qst(0) = 14.48 +- 0.34 | Qst(mid) = 16.58 +- 0.26 [cal 17.63] | mean slope -41.37 +- 9.84
+      virial J=3: rms ln P 0.020 | Qst(0) = 14.28 +- 0.47 | Qst(mid) = 16.57 +- 0.24 [cal 17.63] | mean slope +42.65 +- 35.29
+Ar    T = 306, 307, 325, 344 K, n <= 0.20 (49 isotherm points); calorimetry (22 doses, n 0.006-0.130): Q(0) = 15.76 +- 0.26, slope -0.23 +- 3.30 kJ/mol per mmol/g
+      virial J=1: rms ln P 0.024 | Qst(0) = 15.50 +- 0.43 | Qst(mid) = 17.10 +- 0.21 [cal 15.74] | mean slope +23.60 +- 6.13
+      virial J=2: rms ln P 0.023 | Qst(0) = 14.53 +- 0.66 | Qst(mid) = 17.38 +- 0.26 [cal 15.74] | mean slope +25.83 +- 6.52
+      virial J=3: rms ln P 0.023 | Qst(0) = 14.01 +- 1.06 | Qst(mid) = 17.48 +- 0.28 [cal 15.74] | mean slope +27.93 +- 9.86

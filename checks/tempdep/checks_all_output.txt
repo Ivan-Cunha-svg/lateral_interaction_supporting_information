@@ -1,0 +1,42 @@
+a) dQ_z/dT at fixed loading against -sigma R (1 - tau_n)/m  (J/mol/K)
+   edge k = 1: theta 0.0001:   -8.14 vs   -8.31 (tau_n 0.00, m 1.00); theta 0.01:   -8.12 vs   -8.31 (tau_n 0.04, m 0.96); theta 0.1:   -7.56 vs   -7.92 (tau_n 0.35, m 0.69)
+   edge k = 2: theta 0.0001:  -15.86 vs  -16.61 (tau_n 0.00, m 1.00); theta 0.01:  -14.40 vs  -15.27 (tau_n 0.16, m 0.92); theta 0.1:   -8.18 vs  -10.33 (tau_n 0.64, m 0.58)
+   edge k = 3: theta 0.0001:  -23.34 vs  -24.84 (tau_n 0.01, m 1.00); theta 0.01:  -17.48 vs  -19.37 (tau_n 0.33, m 0.86); theta 0.1:   -7.71 vs  -12.97 (tau_n 0.71, m 0.56)
+
+b) two-dimensional heterogeneity (E, S) joint Gaussian; scale ratio tau_n against the CA prediction
+   sd(E) 6.0, sd(TS) 0.0, corr +0.0: CA prediction 1.000; theta 0.001: tau_n 0.255 (a_rec/RT 1.1); theta 0.01: tau_n 0.455 (a_rec/RT 1.2); theta 0.1: tau_n 0.619 (a_rec/RT 1.7)
+   sd(E) 6.0, sd(TS) 3.0, corr +0.0: CA prediction 0.800; theta 0.001: tau_n 0.282 (a_rec/RT 1.1); theta 0.01: tau_n 0.429 (a_rec/RT 1.3); theta 0.1: tau_n 0.538 (a_rec/RT 1.9)
+   sd(E) 6.0, sd(TS) 3.0, corr -0.8: CA prediction 1.333; theta 0.001: tau_n 0.063 (a_rec/RT 1.0); theta 0.01: tau_n 0.254 (a_rec/RT 1.1); theta 0.1: tau_n 0.546 (a_rec/RT 1.4)
+   sd(E) 6.0, sd(TS) 6.0, corr -0.9: CA prediction 0.500; theta 0.001: tau_n 0.004 (a_rec/RT 1.0); theta 0.01: tau_n 0.027 (a_rec/RT 1.0); theta 0.1: tau_n 0.110 (a_rec/RT 1.2)
+   sd(E) 6.0, sd(TS) 4.0, corr +0.5: CA prediction 0.632; theta 0.001: tau_n 0.372 (a_rec/RT 1.2); theta 0.01: tau_n 0.444 (a_rec/RT 1.5); theta 0.1: tau_n 0.492 (a_rec/RT 2.3)
+
+c) power-law edge with mean-field interaction omega(T) = omega_H - T omega_S: residual of the generalized law
+   omega_H 4.0, omega_S 0.0: theta 0.01: residual +0.035 (with omega_H = omega: +0.035); theta 0.05: residual +0.062 (with omega_H = omega: +0.062); theta 0.1: residual +0.111 (with omega_H = omega: +0.111)
+   omega_H 4.0, omega_S 0.01: theta 0.01: residual +0.035 (with omega_H = omega: +0.065); theta 0.05: residual +0.062 (with omega_H = omega: +0.212); theta 0.1: residual +0.111 (with omega_H = omega: +0.411)
+   omega_H -3.0, omega_S -0.005: theta 0.01: residual +0.035 (with omega_H = omega: +0.020); theta 0.05: residual +0.062 (with omega_H = omega: -0.013); theta 0.1: residual +0.111 (with omega_H = omega: -0.039)
+
+d) Sips with c(T) = c0 + alpha (1 - T0/T) fitted to exact isotherms (282, 300, 318 K; theta 1e-4 to 0.5): alpha/c0
+   exponential (tau = 1): c0 0.419, alpha +0.384, alpha/c0 0.92; rms of ln n 0.009
+   stretched rho = 2 (tau = 2 in the CA): c0 0.423, alpha +0.449, alpha/c0 1.06; rms of ln n 0.045
+   edge k = 2 (tau 3.5 in the bench): c0 0.930, alpha +0.199, alpha/c0 0.21; rms of ln n 0.106
+a') dQ_z/dT at fixed loading against -k R (1 - tau_n)/m for wide edges (J/mol/K)
+   edge k = 1, W = 60.0: theta 1e-06:   -8.31 vs   -8.31 (tau_n 0.00, a_rec/RT 1.00); theta 0.0001:   -8.31 vs   -8.31 (tau_n 0.00, a_rec/RT 1.00); theta 0.001:   -8.31 vs   -8.31 (tau_n 0.01, a_rec/RT 1.01)
+   edge k = 2, W = 80.0: theta 1e-06:  -16.63 vs  -16.63 (tau_n 0.00, a_rec/RT 1.00); theta 0.0001:  -16.42 vs  -16.42 (tau_n 0.03, a_rec/RT 1.01); theta 0.001:  -14.86 vs  -14.86 (tau_n 0.20, a_rec/RT 1.12)
+   edge k = 3, W = 100.0: theta 1e-06:  -24.88 vs  -24.88 (tau_n 0.00, a_rec/RT 1.00); theta 0.0001:  -20.60 vs  -20.60 (tau_n 0.26, a_rec/RT 1.11); theta 0.001:  -12.55 vs  -12.55 (tau_n 0.69, a_rec/RT 1.60)
+
+b') exponential tail (a_E = 8 kJ/mol, E >= 10) with compensation dS/dE = -c/T0 and entropy scatter sd(T0 S)
+   c = +0.0 (1/(1-c) = 1.000), sd(T0 S) = 0.0: theta 0.001: tau_n 1.000, tau 1.000, a_rec/RT 3.21; theta 0.01: tau_n 1.000, tau 1.000, a_rec/RT 3.21; theta 0.1: tau_n 0.975, tau 1.002, a_rec/RT 3.22
+   c = +0.3 (1/(1-c) = 1.429), sd(T0 S) = 0.0: theta 0.001: tau_n 1.427, tau 1.428, a_rec/RT 2.25; theta 0.01: tau_n 1.409, tau 1.423, a_rec/RT 2.25; theta 0.1: tau_n 1.250, tau 1.414, a_rec/RT 2.31
+   c = -0.3 (1/(1-c) = 0.769), sd(T0 S) = 0.0: theta 0.001: tau_n 0.769, tau 0.770, a_rec/RT 4.17; theta 0.01: tau_n 0.769, tau 0.769, a_rec/RT 4.17; theta 0.1: tau_n 0.766, tau 0.770, a_rec/RT 4.17
+   c = +0.3 (1/(1-c) = 1.429), sd(T0 S) = 3.0: theta 0.001: tau_n 1.426, tau 1.428, a_rec/RT 2.25; theta 0.01: tau_n 1.400, tau 1.421, a_rec/RT 2.25; theta 0.1: tau_n 1.171, tau 1.412, a_rec/RT 2.34
+   c = +0.0 (1/(1-c) = 1.000), sd(T0 S) = 3.0: theta 0.001: tau_n 1.000, tau 1.000, a_rec/RT 3.21; theta 0.01: tau_n 0.999, tau 1.000, a_rec/RT 3.21; theta 0.1: tau_n 0.960, tau 1.004, a_rec/RT 3.23
+stretched rho = 2, c = +0.00 (1/(1-c) = 1.00): theta 0.001: tau_n 0.87, tau 1.75, tau/tau_n 2.01; theta 0.01: tau_n 0.89, tau 1.79, tau/tau_n 2.02; theta 0.1: tau_n 0.90, tau 1.83, tau/tau_n 2.04
+stretched rho = 2, c = +0.25 (1/(1-c) = 1.33): theta 0.001: tau_n 0.98, tau 1.97, tau/tau_n 2.00; theta 0.01: tau_n 1.06, tau 2.14, tau/tau_n 2.02; theta 0.1: tau_n 1.10, tau 2.27, tau/tau_n 2.06
+stretched rho = 2, c = -0.25 (1/(1-c) = 0.80): theta 0.001: tau_n 0.74, tau 1.49, tau/tau_n 2.01; theta 0.01: tau_n 0.75, tau 1.50, tau/tau_n 2.01; theta 0.1: tau_n 0.75, tau 1.51, tau/tau_n 2.02
+edge k = 2, c = +0.00 (1/(1-c) = 1.00): theta 0.001: tau_n 0.02, tau 0.19, tau/tau_n 10.05; theta 0.01: tau_n 0.16, tau 1.49, tau/tau_n 9.29; theta 0.1: tau_n 0.64, tau 3.87, tau/tau_n 6.07
+edge k = 2, c = +0.25 (1/(1-c) = 1.33): theta 0.001: tau_n 0.01, tau 0.11, tau/tau_n 7.93; theta 0.01: tau_n 0.13, tau 0.95, tau/tau_n 7.59; theta 0.1: tau_n 0.63, tau 3.68, tau/tau_n 5.82
+edge k = 2, c = -0.25 (1/(1-c) = 0.80): theta 0.001: tau_n 0.02, tau 0.29, tau/tau_n 12.38; theta 0.01: tau_n 0.18, tau 2.03, tau/tau_n 11.01; theta 0.1: tau_n 0.60, tau 3.77, tau/tau_n 6.33
+isosteric enthalpy-entropy line across loadings (exponential tail a_E = 8, E >= 10, S = -c(E-10)/T0)
+  c = +0.30: slope dH/dS across loadings =   1020.7 K   (T_c = T0/c =   1000.0 K)
+  c = +0.15: slope dH/dS across loadings =   2020.8 K   (T_c = T0/c =   2000.0 K)
+  c = -0.30: slope dH/dS across loadings =   -999.9 K   (T_c = T0/c =  -1000.0 K)

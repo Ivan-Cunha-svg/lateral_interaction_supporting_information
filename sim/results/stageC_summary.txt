@@ -1,0 +1,12 @@
+Stage C: entropic part of the interaction (omega_H = 5 kJ/mol; omega = omega_H - T omega_S; T = 300 K)
+
+C-hom  homogeneous lattice gas, L = 128, window theta <= 0.5: two readings
+   omega_S true | MF: omega_H (heat)  omega_G (isotherm)  omega_S | QC: omega_H  omega_G  omega_S   (kJ/mol; J/mol/K)
+     0.0        | 5.24+-0.005      5.012+-0.000          +0.8   | 5.016+-0.005  5.004+-0.001  +0.0      (true omega_G = 5.00)
+    10.0        | 5.10+-0.005      2.005+-0.001          +10.3   | 5.002+-0.005  2.000+-0.001  +10.0      (true omega_G = 2.00)
+
+C-edge  edge k = 2, omega_H = 5 kJ/mol, omega_S = 10 J/(mol K) (omega = 2 kJ/mol at 300 K), 2 realizations, L = 128
+   residual r = Q + 2RT/m - Emax: max |r_MC - r_pred| for theta <= 0.3; predictions with omega_H in the heat and omega in the isotherm,
+   and the same forms with omega_H = omega (entropic part ignored)
+   random: eq global 0.09 (without entropic part 0.69) | eq local 1.63 (without 0.52) | site-by-site 0.04 | r_MC at theta~0.1, 0.3: +0.24, +1.03
+       16: eq global 1.67 (without entropic part 2.33) | eq local 0.11 (without 1.18) | site-by-site 0.11 | r_MC at theta~0.1, 0.3: +1.75, +2.51

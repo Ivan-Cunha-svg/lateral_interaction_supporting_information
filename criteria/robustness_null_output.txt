@@ -1,0 +1,7 @@
+one Langmuir site (Ns = 2.0 mmol/g, K = 0.0195/Torr): exact c2 = -0.0000; z mean +0.20, sd 0.98; fraction with z < -2: 0.0155; z < -3: 0.0010
+two Langmuir sites (K = 0.05 and 0.008/Torr): exact c2 = +0.5654; z mean +9.65, sd 1.17; fraction with z < -2: 0.0000; z < -3: 0.0000
+trend of ln K_ap, C2H6 on silicalite (five isotherms): mean +0.256, sd 0.065, t = +8.8 (4 d.o.f.), two-sided p = 9.1e-04
+Scatchard curvature c2, C2H6 on silicalite (five isotherms): mean -0.155, sd 0.035, t = -10.0 (4 d.o.f.), two-sided p = 5.6e-04
+trend of ln K_ap, SF6 on silicalite (three isotherms): mean -0.675, sd 0.335, t = -3.5 (2 d.o.f.), two-sided p = 7.3e-02
+Scatchard curvature c2, SF6 on silicalite (three isotherms): mean +0.384, sd 0.181, t = +3.7 (2 d.o.f.), two-sided p = 6.7e-02
+300 random spectra x 20 random windows: smallest c2 x (range of n)^2 = -4.50e-13 (never negative beyond rounding)

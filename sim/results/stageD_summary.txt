@@ -1,0 +1,39 @@
+Stage D: protocol of paper I on simulated isotherms with lateral interactions (truth: E_iso = 50 kJ/mol, k = 2)
+  edge k = 2, Emax = 50, W = 22 kJ/mol; isotherms at 282/300/318 K, 20 points, theta 1e-3 - 0.5; 500 replicas per line
+  E_iso, k, Lambda: median [quartiles] over replicas with verdict 'end point' (all replicas if none)
+
+  noise realistic, route isosteric
+    omega/RT=0   none: E_iso 49.94 [49.50, 50.42]  k 1.95 [1.83, 2.09]  Lambda 6.2  | end point 100%
+    omega/RT=1      1: E_iso 49.66 [49.18, 50.10]  k 1.80 [1.65, 1.94]  Lambda 6.5  | end point 100%
+    omega/RT=1     16: E_iso 49.45 [49.06, 49.84]  k 1.66 [1.52, 1.78]  Lambda 6.6  | end point 100%
+    omega/RT=1 random: E_iso 50.32 [49.81, 50.82]  k 2.10 [1.96, 2.24]  Lambda 5.8  | end point 100%, stretched 0%
+    omega/RT=2      1: E_iso 49.44 [48.99, 49.84]  k 1.61 [1.47, 1.75]  Lambda 6.9  | end point 100%
+    omega/RT=2     16: E_iso 49.37 [49.01, 49.76]  k 1.40 [1.27, 1.52]  Lambda 6.9  | end point 100%
+    omega/RT=2 random: E_iso 50.86 [50.37, 51.40]  k 2.31 [2.15, 2.49]  Lambda 5.7  | end point 99%, stretched 1%
+
+  noise realistic, route calorimetric
+    omega/RT=0   none: E_iso 49.84 [49.58, 50.14]  k 1.94 [1.85, 2.00]  Lambda 5.8  | end point 100%
+    omega/RT=1      1: E_iso 49.67 [49.34, 49.91]  k 1.80 [1.72, 1.87]  Lambda 6.1  | end point 100%
+    omega/RT=1     16: E_iso 49.59 [49.35, 49.86]  k 1.71 [1.64, 1.78]  Lambda 6.1  | end point 100%
+    omega/RT=1 random: E_iso 50.29 [49.98, 50.61]  k 2.10 [2.00, 2.20]  Lambda 5.8  | end point 100%
+    omega/RT=2      1: E_iso 49.53 [49.26, 49.84]  k 1.66 [1.58, 1.75]  Lambda 6.3  | end point 100%
+    omega/RT=2     16: E_iso 49.57 [49.33, 49.83]  k 1.49 [1.42, 1.56]  Lambda 6.3  | end point 100%
+    omega/RT=2 random: E_iso 50.85 [50.47, 51.23]  k 2.32 [2.20, 2.43]  Lambda 5.7  | end point 100%, stretched 0%
+
+  noise low, route isosteric
+    omega/RT=0   none: E_iso 49.95 [49.90, 50.01]  k 1.96 [1.94, 1.98]  Lambda 6.1  | end point 100%
+    omega/RT=1      1: E_iso 49.64 [49.59, 49.70]  k 1.79 [1.78, 1.81]  Lambda 6.6  | end point 100%
+    omega/RT=1     16: E_iso 49.44 [49.39, 49.50]  k 1.66 [1.64, 1.67]  Lambda 6.7  | end point 100%
+    omega/RT=1 random: E_iso 50.32 [50.27, 50.38]  k 2.11 [2.09, 2.12]  Lambda 5.8  | end point 100%
+    omega/RT=2      1: E_iso 49.39 [49.33, 49.44]  k 1.60 [1.59, 1.62]  Lambda 6.9  | end point 100%
+    omega/RT=2     16: E_iso 49.40 [49.34, 49.46]  k 1.41 [1.39, 1.43]  Lambda 6.8  | end point 100%
+    omega/RT=2 random: E_iso 50.82 [50.76, 50.89]  k 2.31 [2.29, 2.33]  Lambda 5.7  | end point 100%
+
+  noise low, route calorimetric
+    omega/RT=0   none: E_iso 49.87 [49.84, 49.91]  k 1.94 [1.93, 1.95]  Lambda 5.8  | end point 100%
+    omega/RT=1      1: E_iso 49.63 [49.60, 49.66]  k 1.80 [1.79, 1.80]  Lambda 6.1  | end point 100%
+    omega/RT=1     16: E_iso 49.59 [49.56, 49.62]  k 1.71 [1.70, 1.71]  Lambda 6.1  | end point 100%
+    omega/RT=1 random: E_iso 50.31 [50.28, 50.35]  k 2.11 [2.10, 2.12]  Lambda 5.8  | end point 100%
+    omega/RT=2      1: E_iso 49.51 [49.49, 49.55]  k 1.65 [1.64, 1.66]  Lambda 6.4  | end point 100%
+    omega/RT=2     16: E_iso 49.57 [49.54, 49.59]  k 1.48 [1.48, 1.49]  Lambda 6.2  | end point 100%
+    omega/RT=2 random: E_iso 50.85 [50.80, 50.89]  k 2.32 [2.30, 2.33]  Lambda 5.7  | end point 100%

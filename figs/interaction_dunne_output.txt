@@ -1,0 +1,6 @@
+C2H6/NaX (32.4 C), N_s = 3.3: points heat 8, isotherm 8; omega_H = 5.04 +- 1.25; omega_G = 3.11 +- 0.07; difference = 1.94 +- 1.25 kJ/mol; omega_S = 6.3 +- 4.1 J/mol/K; rms: heat 0.16 kJ/mol, ln P 0.010
+SF6/NaX (31.6 C), N_s = 2.3: points heat 6, isotherm 7; omega_H = 4.89 +- 1.54; omega_G = 1.17 +- 0.01; difference = 3.73 +- 1.54 kJ/mol; omega_S = 12.2 +- 5.0 J/mol/K; rms: heat 0.17 kJ/mol, ln P 0.002
+SF6/H-ZSM-5 (21.7 C), N_s = 1.7: points heat 9, isotherm 8; omega_H = 3.68 +- 1.21; omega_G = -2.03 +- 0.15; difference = 5.70 +- 1.22 kJ/mol; omega_S = 19.3 +- 4.1 J/mol/K; rms: heat 0.30 kJ/mol, ln P 0.018
+sensitivity to the assumed capacity (same points): N_s factor, omega_H, omega_G, difference (kJ/mol)
+   C2H6/NaX: x0.8: 4.03, 3.61, +0.42;  x0.9: 4.54, 3.32, +1.22;  x1.0: 5.04, 3.11, +1.94;  x1.1: 5.55, 2.94, +2.61;  x1.25: 6.30, 2.74, +3.56
+   SF6/NaX: x0.8: 3.92, 2.10, +1.81;  x0.9: 4.41, 1.59, +2.81;  x1.0: 4.89, 1.17, +3.73;  x1.1: 5.38, 0.79, +4.59;  x1.25: 6.12, 0.29, +5.83
