@@ -2,10 +2,8 @@
 
 **Lateral Interactions on Heterogeneous Adsorbents: Distribution-Free Criteria from the Isotherm and the Heat, Surface Topography and Monte Carlo Tests**
 
-Journal: *Adsorption* (Springer Nature)
-
 Author: Ivan E. Cunha, Department of Biological Sciences, Santa Catarina State University (UDESC), Laguna, Santa Catarina, Brazil.
-Corresponding author: ivan.cunha@udesc.br
+Corresponding author: ivan_eugenio@outlook.com
 
 Repository: https://github.com/Ivan-Cunha-svg/lateral_interaction_supporting_information
 
